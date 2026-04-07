@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="Configuration-ddl-01">
+
+		<createTable tableName="Configuration">
+
+			<column name="id" type="INTEGER" autoIncrement="true">
+				<constraints primaryKey="true" nullable="false" />
+			</column>
+			<column name="marketName" type="VARCHAR(25)">
+				<constraints nullable="false" />
+			</column>
+			<column name="timeRange" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="activeBot" type="BOOLEAN">
+				<constraints nullable="false" />
+			</column>
+			<column name="demo" type="BOOLEAN">
+				<constraints nullable="false" />
+			</column>
+			<column name="email" type="BOOLEAN" defaultValueBoolean="false">
+				<constraints nullable="true" />
+			</column>
+			<column name="userId" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="botName" type="VARCHAR(50)">
+				<constraints nullable="true" />
+			</column>
+			<column name="maxNumOrders" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="maxBidOrder" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="marginOrder" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="marginAfterSellOrder" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="sleepAfterSell" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="minGainOrder" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="stopBuy" type="BOOLEAN" defaultValueBoolean="false"/>
+			<column name="stopLost" type="DOUBLE" >
+				<constraints nullable="false" />
+			</column>
+			<column name="afterStopLostBuy" type="DOUBLE">
+				<constraints nullable="true" />
+			</column>
+			<column name="afterStopLostSell" type="DOUBLE">
+				<constraints nullable="true" />
+			</column>
+			<column name="rsiPeriod" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="rsiBuy" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="rsiSell" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="williamsPeriod" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="williamsBuy" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="williamsSell" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="macdFastPeriod" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="macdSlowPeriod" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="macdSignalPeriod" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="mas" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+
+		</createTable>
+
+		<addForeignKeyConstraint
+			constraintName="Market_Configuration_FK" baseColumnNames="marketName"
+			baseTableName="Configuration" referencedColumnNames="marketName"
+			referencedTableName="Market" />
+
+		<addForeignKeyConstraint
+			constraintName="User_Configuration_FK" baseColumnNames="userId"
+			baseTableName="Configuration" referencedColumnNames="userId"
+			referencedTableName="User" />
+			
+	</changeSet>
+	
+</databaseChangeLog>

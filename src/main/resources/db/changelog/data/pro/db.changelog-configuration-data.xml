@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="Configuration-data">
+
+		<insert tableName="Configuration">
+
+			<column name="id" value="1" />
+			<column name="marketName" value="USDT-NEO" />
+
+			<column name="description" value="Default configuration" />
+			<column name="activeBot" valueBoolean="false" />
+			<column name="demo" valueBoolean="false" />
+			<column name="audio" valueBoolean="false" />
+			<column name="lock_" valueBoolean="false" />
+			
+			<column name="profitType" value="USDT" />
+
+			<column name="maxNumOrders" value="5" />
+			<column name="maxBidOrder" value="0.0001217" />
+			<column name="timeRange" value="5" />
+			<column name="updateLoop" value="150" />
+
+			<column name="rsiPeriod" value="14" />
+			<column name="rsiBuy" value="30" />
+			<column name="rsiSell" value="70" />
+
+			<column name="williamsPeriod" value="14" />
+			<column name="williamsBuy" value="-80" />
+			<column name="williamsSell" value="-20" />
+
+			<column name="macdFastPeriod" value="12" />
+			<column name="macdSlowPeriod" value="26" />
+			<column name="macdSignalPeriod" value="9" />
+
+			<column name="minGainOrder" value="0.00002433" />
+			<column name="stopLost" value="0.0" />
+			<column name="marginOrders" value="-1.66" />
+			<column name="marginAfterSellOrder" value="-3.33" />
+			<column name="sleepAfterSell" value="86400" />
+		</insert>
+
+		<insert tableName="Configuration">
+
+			<column name="id" value="2" />
+			<column name="marketName" value="USD-XRP" />
+
+			<column name="description" value="Demo configuration" />
+			<column name="activeBot" valueBoolean="false" />
+			<column name="demo" valueBoolean="false" />
+			<column name="audio" valueBoolean="false" />
+			<column name="lock_" valueBoolean="false" />
+			
+			<column name="profitType" value="USD" />
+
+			<column name="maxNumOrders" value="5" />
+			<column name="maxBidOrder" value="87.8" />
+			<column name="timeRange" value="5" />
+			<column name="updateLoop" value="150" />
+
+			<column name="rsiPeriod" value="14" />
+			<column name="rsiBuy" value="33.5" />
+			<column name="rsiSell" value="67.5" />
+
+			<column name="williamsPeriod" value="14" />
+			<column name="williamsBuy" value="-80" />
+			<column name="williamsSell" value="-20" />
+
+			<column name="macdFastPeriod" value="12" />
+			<column name="macdSlowPeriod" value="26" />
+			<column name="macdSignalPeriod" value="9" />
+
+			<column name="minGainOrder" value="1.2" />
+			<column name="stopLost" value="0.0" />
+			<column name="marginOrders" value="-1.66" />
+			<column name="marginAfterSellOrder" value="-3.33" />
+			<column name="sleepAfterSell" value="7200" />
+		</insert>
+
+		<insert tableName="Configuration">
+
+			<column name="id" value="3" />
+			<column name="marketName" value="USD-BTC" />
+
+			<column name="description" value="Default configuration" />
+			<column name="activeBot" valueBoolean="false" />
+			<column name="demo" valueBoolean="false" />
+			<column name="audio" valueBoolean="false" />
+			<column name="lock_" valueBoolean="false" />
+			
+			<column name="profitType" value="BTC" />
+
+			<column name="maxNumOrders" value="5" />
+			<column name="maxBidOrder" value="0.0001217" />
+			<column name="timeRange" value="5" />
+			<column name="updateLoop" value="150" />
+
+			<column name="rsiPeriod" value="14" />
+			<column name="rsiBuy" value="30" />
+			<column name="rsiSell" value="70" />
+
+			<column name="williamsPeriod" value="14" />
+			<column name="williamsBuy" value="-80" />
+			<column name="williamsSell" value="-20" />
+
+			<column name="macdFastPeriod" value="12" />
+			<column name="macdSlowPeriod" value="26" />
+			<column name="macdSignalPeriod" value="9" />
+
+			<column name="minGainOrder" value="0.00002433" />
+			<column name="stopLost" value="0.0" />
+			<column name="marginOrders" value="-1.66" />
+			<column name="marginAfterSellOrder" value="-3.33" />
+			<column name="sleepAfterSell" value="86400" />
+		</insert>
+
+		<insert tableName="Configuration">
+
+			<column name="id" value="4" />
+			<column name="marketName" value="USD-BTC" />
+
+			<column name="description" value="Default configuration" />
+			<column name="activeBot" valueBoolean="false" />
+			<column name="demo" valueBoolean="false" />
+			<column name="audio" valueBoolean="false" />
+			<column name="lock_" valueBoolean="false" />
+			
+			<column name="profitType" value="USD" />
+
+			<column name="maxNumOrders" value="5" />
+			<column name="maxBidOrder" value="0.0001217" />
+			<column name="timeRange" value="60" />
+			<column name="updateLoop" value="150" />
+
+			<column name="rsiPeriod" value="14" />
+			<column name="rsiBuy" value="30" />
+			<column name="rsiSell" value="70" />
+
+			<column name="williamsPeriod" value="14" />
+			<column name="williamsBuy" value="-80" />
+			<column name="williamsSell" value="-20" />
+
+			<column name="macdFastPeriod" value="12" />
+			<column name="macdSlowPeriod" value="26" />
+			<column name="macdSignalPeriod" value="9" />
+
+			<column name="minGainOrder" value="0.00002433" />
+			<column name="stopLost" value="0.0" />
+			<column name="marginOrders" value="-1.66" />
+			<column name="marginAfterSellOrder" value="-3.33" />
+			<column name="sleepAfterSell" value="86400" />
+		</insert>
+
+		<insert tableName="Configuration">
+
+			<column name="id" value="5" />
+			<column name="marketName" value="USD-DOGE" />
+
+			<column name="description" value="Default configuration" />
+			<column name="activeBot" valueBoolean="false" />
+			<column name="demo" valueBoolean="false" />
+			<column name="audio" valueBoolean="false" />
+			<column name="lock_" valueBoolean="false" />
+			
+			<column name="profitType" value="USD" />
+
+			<column name="maxNumOrders" value="5" />
+			<column name="maxBidOrder" value="14" />
+			<column name="timeRange" value="5" />
+			<column name="updateLoop" value="150" />
+
+			<column name="rsiPeriod" value="14" />
+			<column name="rsiBuy" value="30" />
+			<column name="rsiSell" value="70" />
+
+			<column name="williamsPeriod" value="14" />
+			<column name="williamsBuy" value="-80" />
+			<column name="williamsSell" value="-20" />
+
+			<column name="macdFastPeriod" value="12" />
+			<column name="macdSlowPeriod" value="26" />
+			<column name="macdSignalPeriod" value="9" />
+
+			<column name="minGainOrder" value="0.25" />
+			<column name="stopLost" value="0.0" />
+			<column name="marginOrders" value="-1.66" />
+			<column name="marginAfterSellOrder" value="-3.33" />
+			<column name="sleepAfterSell" value="3600" />
+		</insert>
+
+
+
+	</changeSet>
+</databaseChangeLog>

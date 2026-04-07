@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="User-ddl-C-01">
+
+		<createTable tableName="User">
+
+			<column name="userId" type="INTEGER">
+				<constraints nullable="false" primaryKey="true"/>
+			</column>
+			<column name="name" type="VARCHAR(50)"/>
+			<column name="email" type="VARCHAR(50)"/>
+			<column name="level" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="status" type="VARCHAR(25)">
+				<constraints nullable="false" />
+			</column>
+			<column name="endDate" type="VARCHAR(50)">
+				<constraints nullable="false" />
+			</column>
+			<column name="apiKey" type="VARCHAR(50)"/>
+			<column name="apiKeySecret" type="VARCHAR(50)"/>
+		</createTable>
+
+	</changeSet>
+	
+</databaseChangeLog>

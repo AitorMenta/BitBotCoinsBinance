@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="OrderHistoric-ddl">
+
+		<createTable tableName="OrderHistoric">
+
+			<column autoIncrement="true" name="id" type="INTEGER">
+				<constraints primaryKey="true" />
+			</column>
+			<column name="orderId" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="marketName" type="VARCHAR(25)">
+				<constraints nullable="false" />
+			</column>
+			<column name="configurationId" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="timeRange" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="direction" type="VARCHAR(10)">
+				<constraints nullable="false" />
+			</column>
+			<column name="status" type="VARCHAR(10)">
+				<constraints nullable="false" />
+			</column>
+			<column name="quantity" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="fillQuantity" type="DOUBLE">
+				<constraints nullable="true" />
+			</column>
+			<column name="limit_" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="commission" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="proceeds" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="totals" type="DOUBLE">
+				<constraints nullable="true" />
+			</column>
+			<column name="uuid" type="VARCHAR(50)">
+				<constraints nullable="false" />
+			</column>
+			<column name="father" type="VARCHAR(50)">
+				<constraints nullable="true" />
+			</column>
+			<column name="updatedAt" type="VARCHAR(50)">
+				<constraints nullable="true" />
+			</column>
+			<column name="createdAt" type="VARCHAR(50)">
+				<constraints nullable="true" />
+			</column>
+		</createTable>
+
+		</changeSet>
+	
+</databaseChangeLog>

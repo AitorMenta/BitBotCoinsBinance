@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="Market-ddl-01">
+
+		<createTable tableName="Market">
+			<column name="marketName" type="VARCHAR(25)">
+				<constraints primaryKey="true" />
+			</column>
+			<column name="marketCurrency" type="VARCHAR(25)">
+				<constraints nullable="false" />
+			</column>
+			<column name="baseCurrency" type="VARCHAR(25)">
+				<constraints nullable="false" />
+			</column>
+			<column name="minTradeSize" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="isActive" type="BOOLEAN">
+				<constraints nullable="false" />
+			</column>
+			<column name="logoUrl" type="VARCHAR(100)"/>
+		</createTable>
+		
+		</changeSet>
+
+</databaseChangeLog>

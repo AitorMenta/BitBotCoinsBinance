@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="Transaction-data-01">
+
+		<insert tableName="Transaction">
+
+			<column name="id" value="1" />
+			<column name="marketName" value="BTC-XRP" />
+			<column name="configurationId" value="2" />
+			<column name="buyAt" value="0.00001869" />
+			<column name="sellAt" value="0.00002869" />
+			<column name="costBuyAt" value="0.00000003738" />
+			<column name="costSellAt" value="0.00000003738" />
+			<column name="resume" value="0.00000001000" />
+			<column name="currency" value="BTC" />
+
+		</insert>
+
+	</changeSet>
+</databaseChangeLog>

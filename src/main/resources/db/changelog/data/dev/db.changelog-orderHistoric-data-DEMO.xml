@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+<changeSet author="Aitor.Alcaniz" id="OrderHistoric-data-01">
+	
+		<insert tableName="OrdersHistoric">
+			<column name="id" value="1" />
+			<column name="orderId" value="10" />			
+			<column name="marketName" value="USD-BTC" />
+			<column name="configurationId" value="3" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="CLOSED" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_54e2c2f4-37ea-486d-af" />
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			
+		</insert>
+		
+		<insert tableName="OrdersHistoric">
+			<column name="id" value="2" />
+			<column name="orderId" value="11" />
+			<column name="marketName" value="USD-BTC" />
+			<column name="configurationId" value="3" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="CLOSED" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_64e2c2f4-37ea-486d-af" />
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="stopLostId" value="5" />	
+		</insert>
+	</changeSet>
+	
+	<changeSet author="Aitor.Alcaniz" id="OrderHistoric-data-2">
+	
+		<insert tableName="OrdersHistoric">
+			<column name="id" value="3" />
+			<column name="orderId" value="10" />			
+			<column name="marketName" value="BTC-ADA" />
+			<column name="configurationId" value="6" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="CLOSED" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_84e2c2f4-37ea-486d-af" />
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			
+		</insert>
+		
+		<insert tableName="OrdersHistoric">
+			<column name="id" value="4" />
+			<column name="orderId" value="11" />
+			<column name="marketName" value="BTC-QNT" />
+			<column name="configurationId" value="7" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="CLOSED" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_10e2c2f4-37ea-486d-af" />
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="stopLostId" value="6" />	
+		</insert>
+	</changeSet>
+</databaseChangeLog>

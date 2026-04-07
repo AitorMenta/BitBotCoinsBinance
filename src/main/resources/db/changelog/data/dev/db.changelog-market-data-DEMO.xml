@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="Market-data-01">
+
+
+		<insert tableName="Market">
+
+			<column name="marketName" value="BTC-XRP" />
+			<column name="marketCurrency" value="XRP" />
+			<column name="baseCurrency" value="BTC" />
+			<column name="minTradeSize" value="0.0001218" />
+			<column name="isActive" valueBoolean="true" />
+		</insert>
+
+		<insert tableName="Market">
+
+			<column name="marketName" value="USD-BTC" />
+			<column name="marketCurrency" value="USD" />
+			<column name="baseCurrency" value="BTC" />
+			<column name="minTradeSize" value="0.0001218" />
+			<column name="isActive" valueBoolean="true" />
+		</insert>
+
+		<insert tableName="Market">
+
+			<column name="marketName" value="USD-DOGE" />
+			<column name="marketCurrency" value="DOGE" />
+			<column name="baseCurrency" value="USD" />
+			<column name="minTradeSize" value="7.78634270" />
+			<column name="isActive" valueBoolean="true" />
+		</insert>
+
+	</changeSet>
+	
+</databaseChangeLog>

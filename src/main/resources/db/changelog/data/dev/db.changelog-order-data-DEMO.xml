@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="Order-data-01">
+
+		<insert tableName="Orders">
+
+			<column name="id" value="1" />
+			<column name="marketName" value="BTC-XRP" />
+			<column name="configurationId" value="2" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="CLOSED" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+<!-- 			<column name="ganancias" value="0" /> -->
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_c4e2c2f4-37ea-486d-af" />
+<!-- 			<column name="father" value="5" /> -->
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			
+		</insert>
+
+	</changeSet>
+	<changeSet author="Aitor.Alcaniz" id="Orders-data-1">
+
+		<insert tableName="Orders">
+
+			<column name="id" value="2" />
+			<column name="marketName" value="USD-DOGE" />
+			<column name="configurationId" value="8" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="SELL" />
+			<column name="status" value="OPEN" />
+			<column name="quantity" value="50.72795265" />
+			<column name="fillQuantity" value="50.72795265" />
+			<column name="limit_" value="0.28694" />
+			<column name="commission" value="0.10916909" />
+			<column name="proceeds" value="14.55587873" />
+			<column name="totals" value="14.44670964" /> 
+			<column name="uuid" value="1053b6aa-fa33-4ac3-bba8-f27cd3f8e92e" />
+			<column name="father" value="84c29c38-242e-49e5-98b3-74a2ed5d012d" />
+			<column name="updatedAt" value="2021-09-01T17:05:04.09Z" />
+			<column name="createdAt" value="2021-09-01T17:05:00.92Z" />
+			<column name="stopLostId" value="2" />
+				
+		</insert>
+		<insert tableName="Orders">
+
+			<column name="id" value="3" />
+			<column name="marketName" value="USD-DOGE" />
+			<column name="configurationId" value="8" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="SELL" />
+			<column name="status" value="OPEN" />
+			<column name="quantity" value="50.72795265" />
+			<column name="fillQuantity" value="50.72795265" />
+			<column name="limit_" value="0.28694" />
+			<column name="commission" value="0.10916909" />
+			<column name="proceeds" value="14.55587873" />
+			<column name="totals" value="14.44670964" /> 
+			<column name="uuid" value="3cccb510-0df2-4afc-9894-92ad7d6167d2" />
+			<column name="father" value="f7968064-03d4-4cac-a3cc-b9a0aa05474a" />
+			<column name="updatedAt" value="2021-09-01T17:05:04.09Z" />
+			<column name="createdAt" value="2021-09-01T17:05:00.92Z" />
+			<column name="stopLostId" value="2" />
+				
+		</insert>
+
+		<insert tableName="Orders">
+
+			<column name="id" value="4" />
+			<column name="marketName" value="USD-DOGE" />
+			<column name="configurationId" value="8" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="SELL" />
+			<column name="status" value="OPEN" />
+			<column name="quantity" value="49.30621756" />
+			<column name="fillQuantity" value="49.30621756" />
+			<column name="limit_" value="0.2973" />
+			<column name="commission" value="0.07329369" />
+			<column name="proceeds" value="14.65873848" />
+			<column name="totals" value="14.58544479" /> 
+			<column name="uuid" value="143b8aca-d80a-4b93-b696-fe3d58c029ce" />
+			<column name="father" value="1c065025-894c-4934-ad64-d717821e7928" />
+			<column name="updatedAt" value="2021-10-28T06:10:02.2Z" />
+			<column name="createdAt" value="2021-10-28T06:10:01.5Z" />
+			<column name="stopLostId" value="2" />
+				
+		</insert>
+		
+		<insert tableName="Orders">
+			<column name="id" value="5" />
+			<column name="marketName" value="BTC-XRP" />
+			<column name="configurationId" value="2" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="CLOSED" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_d4e2c2f4-37ea-486d-af" />
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+		
+		</insert>
+
+
+	</changeSet>
+	
+	<changeSet author="Aitor.Alcaniz" id="Orders-data-2">
+	
+		<insert tableName="Orders">
+			<column name="id" value="6" />
+			<column name="marketName" value="USD-BTC" />
+			<column name="configurationId" value="4" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="CLOSED" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_f4e2c2f4-37ea-486d-af" />
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="stopLostId" value="3" />	
+		</insert>
+	</changeSet>
+	
+	<changeSet author="Aitor.Alcaniz" id="Orders-data-3">
+	
+		<insert tableName="Orders">
+			<column name="id" value="7" />
+			<column name="marketName" value="USD-BTC" />
+			<column name="configurationId" value="4" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="OPEN" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_14e2c2f4-37ea-486d-af" />
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			
+		</insert>
+		
+		<insert tableName="Orders">
+			<column name="id" value="8" />
+			<column name="marketName" value="USD-BTC" />
+			<column name="configurationId" value="4" />
+			<column name="timeRange" value="5" />
+			<column name="direction" value="BUY" />
+			<column name="status" value="OPEN" />
+			<column name="quantity" value="6.498480470840022" />
+			<column name="fillQuantity" value="6.498480470840022" />
+			<column name="limit_" value="0.00001869" />
+			<column name="commission" value="0.00000003738" />
+			<column name="proceeds" value="0" /> 
+			<column name="uuid" value="5_DEMO_BTC-XRP_24e2c2f4-37ea-486d-af" />
+			<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+			<column name="stopLostId" value="4" />	
+		</insert>
+	</changeSet>
+	<changeSet author="Aitor.Alcaniz" id="Orders-data-4">
+		
+			<insert tableName="Orders">
+				<column name="id" value="9" />
+				<column name="marketName" value="USD-BTC" />
+				<column name="configurationId" value="3" />
+				<column name="timeRange" value="5" />
+				<column name="direction" value="SELL" />
+				<column name="status" value="OPEN" />
+				<column name="quantity" value="6.498480470840022" />
+				<column name="fillQuantity" value="6.498480470840022" />
+				<column name="limit_" value="0.00001869" />
+				<column name="commission" value="0.00000003738" />
+				<column name="proceeds" value="0" /> 
+				<column name="uuid" value="5_DEMO_BTC-XRP_34e2c2f4-37ea-486d-af" />
+				<column name="father" value="5_DEMO_BTC-XRP_54e2c2f4-37ea-486d-af" />
+				<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+				<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+				
+			</insert>
+			
+			<insert tableName="Orders">
+				<column name="id" value="10" />
+				<column name="marketName" value="USD-BTC" />
+				<column name="configurationId" value="3" />
+				<column name="timeRange" value="5" />
+				<column name="direction" value="SELL" />
+				<column name="status" value="OPEN" />
+				<column name="quantity" value="6.498480470840022" />
+				<column name="fillQuantity" value="6.498480470840022" />
+				<column name="limit_" value="0.00001869" />
+				<column name="commission" value="0.00000003738" />
+				<column name="proceeds" value="0" /> 
+				<column name="uuid" value="5_DEMO_BTC-XRP_44e2c2f4-37ea-486d-af" />
+				<column name="father" value="5_DEMO_BTC-XRP_64e2c2f4-37ea-486d-af" />
+				<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+				<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+				<column name="stopLostId" value="5" />	
+			</insert>
+		</changeSet>
+		<changeSet author="Aitor.Alcaniz" id="Orders-data-5">
+		
+			<insert tableName="Orders">
+				<column name="id" value="13" />
+				<column name="marketName" value="BTC-ADA" />
+				<column name="configurationId" value="6" />
+				<column name="timeRange" value="5" />
+				<column name="direction" value="SELL" />
+				<column name="status" value="CLOSED" />
+				<column name="quantity" value="6.498480470840022" />
+				<column name="fillQuantity" value="6.498480470840022" />
+				<column name="limit_" value="0.00001869" />
+				<column name="commission" value="0.00000003738" />
+				<column name="proceeds" value="0" /> 
+				<column name="uuid" value="5_DEMO_BTC-XRP_74e2c2f4-37ea-486d-af" />
+				<column name="father" value="5_DEMO_BTC-XRP_84e2c2f4-37ea-486d-af" />
+				<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+				<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+				
+			</insert>
+			
+			<insert tableName="Orders">
+				<column name="id" value="14" />
+				<column name="marketName" value="BTC-QNT" />
+				<column name="configurationId" value="7" />
+				<column name="timeRange" value="5" />
+				<column name="direction" value="SELL" />
+				<column name="status" value="CLOSED" />
+				<column name="quantity" value="6.498480470840022" />
+				<column name="fillQuantity" value="6.498480470840022" />
+				<column name="limit_" value="0.00001869" />
+				<column name="commission" value="0.00000003738" />
+				<column name="proceeds" value="0" /> 
+				<column name="uuid" value="5_DEMO_BTC-XRP_94e2c2f4-37ea-486d-af" />
+				<column name="father" value="5_DEMO_BTC-XRP_10e2c2f4-37ea-486d-af" />
+				<column name="updatedAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+				<column name="createdAt" value="2021-08-05T12:51:00.515834+02:00[Europe/Paris]" />
+<!-- 				<column name="stopLostId" value="5" />	 -->
+			</insert>
+		</changeSet>
+</databaseChangeLog>

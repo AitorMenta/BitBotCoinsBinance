@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="User-data-01">
+
+		<insert tableName="User">
+
+			<column name="userId" value="1" />
+			<column name="level" value="1" />
+			<column name="status" value="active" />
+			<column name="endDate" value="2022-12-15 23:59:59" />
+			<column name="apiKey" value="e4d19be5750c404bb4ff0e8961edd311" />
+			<column name="apiKeySecret" value="d7c292c931534fb3997c942e959c6349" />
+			<column name="email" value="aitormenta570@gmail.com" />
+			<column name="name" value="Aitor" />
+
+		</insert>
+
+	</changeSet>
+</databaseChangeLog>

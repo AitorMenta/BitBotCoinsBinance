@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+	xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+	xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd
+    http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+	<changeSet author="Aitor.Alcaniz" id="MarketSummary-ddl-01">
+
+		<createTable tableName="MarketSummary">
+			<column autoIncrement="true" name="id" type="INTEGER">
+				<constraints primaryKey="true" />
+			</column>
+			<column name="startsAt" type="VARCHAR(25)">
+				<constraints nullable="false" />
+			</column>
+			<column name="marketName" type="VARCHAR(25)">
+				<constraints nullable="false" />
+			</column>
+			<column name="timeRange" type="INTEGER">
+				<constraints nullable="false" />
+			</column>
+			<column name="last" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="high" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="low" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="close" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="open" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="volume" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="baseVolume" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="quoteVolume" type="DOUBLE">
+				<constraints nullable="false" />
+			</column>
+			<column name="macd" type="DOUBLE">
+				<constraints nullable="true" />
+			</column>
+			<column name="_signal" type="DOUBLE">
+				<constraints nullable="true" />
+			</column>
+			<column name="rsi" type="DOUBLE">
+				<constraints nullable="true" />
+			</column>
+			<column name="williams" type="DOUBLE">
+				<constraints nullable="true" />
+			</column>
+		</createTable>
+	</changeSet>
+</databaseChangeLog>
